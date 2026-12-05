@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PriceDropper - Smart Discount Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>PriceDropper</h1>
+        <p>Smart Discount Calculator</p>
+
+        <div class="input-group">
+            <label>Original Price (₹)</label>
+            <input type="number" id="price" placeholder="Enter Price">
+        </div>
+
+        <div class="input-group">
+            <label>Discount Percentage (%)</label>
+            <input type="number" id="discount" placeholder="Enter Discount">
+        </div>
+
+        <button onclick="calculateDiscount()">
+            Calculate
+        </button>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
